@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Courier New', Courier, monospace;
+}
+
+.neon-text-cyan {
+  text-shadow: 0 0 5px #00f3ff, 0 0 10px #00f3ff;
+}
+
+.neon-text-magenta {
+  text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff;
+}
+
+.neon-text-green {
+  text-shadow: 0 0 5px #39ff14, 0 0 10px #39ff14;
+}
+
+.neon-box-cyan {
+  box-shadow: 0 0 10px #00f3ff, inset 0 0 3px #00f3ff;
+}
+
+.neon-box-magenta {
+  box-shadow: 0 0 10px #ff00ff, inset 0 0 3px #ff00ff;
+}
+
+.neon-box-green {
+  box-shadow: 0 0 8px #39ff14, inset 0 0 4px #39ff14;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SynthSnake",
+  "description": "A retro neon snake game that combines a music player featuring 3 AI-generated synthwave tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
